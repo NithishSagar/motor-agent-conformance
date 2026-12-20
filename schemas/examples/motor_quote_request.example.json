@@ -1,0 +1,58 @@
+{
+  "identifiers": {
+    "vehicle_registration": {"value": "AB12CDE", "provenance": "attested", "source": "customer"}
+  },
+  "drivers": [
+    {
+      "is_proposer": true,
+      "date_of_birth": {"value": "1988-04-12", "provenance": "attested", "source": "customer"},
+      "relationship_to_proposer": {"value": "self", "provenance": "attested", "source": "customer"},
+      "occupation": {"value": "Teacher", "provenance": "attested", "source": "customer"},
+      "employment_status": {"value": "full_time", "provenance": "attested", "source": "customer"},
+      "driving_licence_number": {"value": "tok_dln_7f3a", "provenance": "attested", "source": "customer"},
+      "licence_type": {"value": "full_uk", "provenance": "attested", "source": "MyLicence"},
+      "licence_held_years": {"value": 12, "provenance": "attested", "source": "MyLicence"},
+      "convictions": {"value": [], "provenance": "attested", "source": "customer"},
+      "medical_conditions_dvla_notifiable": {"value": false, "provenance": "attested", "source": "customer"},
+      "homeowner_status": {"value": true, "provenance": "attested", "source": "customer"},
+      "uk_residency_since": {"value": "1988-04-12", "provenance": "attested", "source": "customer"},
+      "claims_history": {"value": [], "provenance": "attested", "source": "CUE"}
+    }
+  ],
+  "household": {
+    "household_members_who_may_drive": {
+      "value": [{"member_ref": "partner", "relationship_to_proposer": "partner", "status": "excluded"}],
+      "provenance": "attested",
+      "source": "customer"
+    }
+  },
+  "vehicle": {
+    "make": {"value": "Ford", "provenance": "enriched", "source": "DVLA"},
+    "model": {"value": "Fiesta", "provenance": "enriched", "source": "DVLA"},
+    "year": {"value": 2019, "provenance": "enriched", "source": "DVLA"},
+    "fuel": {"value": "petrol", "provenance": "enriched", "source": "DVLA"},
+    "value": {"value": 9500, "provenance": "attested", "source": "customer"},
+    "modifications": {"value": [], "provenance": "attested", "source": "customer"},
+    "security": {"value": {"alarm": true, "immobiliser": true, "tracker": false}, "provenance": "attested", "source": "customer"},
+    "ownership": {"value": true, "provenance": "attested", "source": "customer"},
+    "registered_keeper": {"value": true, "provenance": "attested", "source": "customer"},
+    "overnight_location": {"value": "driveway", "provenance": "attested", "source": "customer"},
+    "write_off_theft_flag": {"value": {"write_off": false, "theft": false}, "provenance": "enriched", "source": "MIAFTR"}
+  },
+  "usage": {
+    "class_of_use": {"value": "social_domestic_commuting", "provenance": "attested", "source": "customer"},
+    "annual_mileage": {"value": 8000, "provenance": "attested", "source": "customer"},
+    "commute_destination": {"value": "Leeds LS1", "provenance": "attested", "source": "customer"}
+  },
+  "cover": {
+    "cover_type": {"value": "comprehensive", "provenance": "attested", "source": "customer"},
+    "voluntary_excess": {"value": 250, "provenance": "attested", "source": "customer"},
+    "ncd_years": {"value": 6, "provenance": "attested", "source": "customer"},
+    "claim_free_years_as_main_driver": {"value": 6, "provenance": "attested", "source": "customer"},
+    "cover_start_date": {"value": "2027-01-15", "provenance": "attested", "source": "customer"},
+    "payment_frequency": {"value": "annual", "provenance": "attested", "source": "customer"}
+  },
+  "declarations": {
+    "previous_insurance_refused_cancelled_voided": {"value": false, "provenance": "attested", "source": "customer"}
+  }
+}
