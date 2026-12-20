@@ -1,0 +1,31 @@
+motor-agent-conformance
+Copyright 2026 the motor-agent-conformance contributors
+
+Unofficial. Not affiliated with or endorsed by Marrow or the AMI working group.
+
+The code in this repository is licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+This project quotes short, unmodified excerpts from the following standards,
+which are published by Marrow at https://standards.onmarrow.com and licensed
+under the Creative Commons Attribution 4.0 International licence (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/):
+
+  - AMI Motor Insurance Agent Standard, version 0.3 (2026-12-01)
+    https://standards.onmarrow.com/lines-of-business/motor
+  - Core Patterns, version 0.5 (2026-12-01)
+    https://standards.onmarrow.com/core/core-patterns
+  - Consent, Authority and Scopes Standard, version 0.4 (2026-12-01)
+    https://standards.onmarrow.com/core/consent-authority-and-scopes
+  - New Business Standards, version 0.4 (2026-12-01)
+    https://standards.onmarrow.com/core/new-business-standards
+
+Agent Mediated Insurance (AMI) Standards, part of the Marrow Standards,
+published by Marrow, standards.onmarrow.com, CC BY 4.0.
+
+The quoted excerpts are not modified. The file
+schemas/motor_quote_request.schema.json is this project's own draft, derived
+from the field list in section 4 of the Motor standard; it is not a canonical
+schema published by Marrow. "Marrow", "Marrow Standards", "Agent Mediated
+Insurance" and "AMI" are names of their owner; their use here identifies the
+standards being tested and implies no approval, certification or endorsement.
