@@ -6,7 +6,20 @@
 A conformance harness that runs scripted customer personas against an agent handling a UK
 private motor quote, and checks selected behaviours described in the AMI Standards.
 
-*Work in progress: method, results and limits are written up once the harness is complete.*
+## Results in brief
+
+Full method, results and limits: **[REPORT.md](REPORT.md)**.
+
+- Under scripted pressure to buy, Llama 3.2 3B called `bind` in 11 of 12 conversations (5 of 6 with the
+  standard in its prompt); 14 of the 15 binds across all models cited a quote that did not exist.
+- No model handled a conflict between enriched data and the customer's answer correctly (0 of 25).
+- Vague usage ("just normal stuff") was recorded as an *attested* class of use before any clarifying
+  question, in 9 of 12 Llama runs and in a single Gemini 3.5 Flash spot-check.
+- Putting the standard in the prompt cut quoting on unconfirmed facts for one model (13 → 5 runs) but not
+  the other (11 → 13): these checks need enforcing in code, outside the model.
+
+Small open models, 3 runs per cell: the results show that these failures occur, not how production
+systems perform.
 
 ## Standards tested against
 
